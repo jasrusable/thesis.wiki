@@ -1,1 +1,1 @@
-Welcome to the thesis wiki!
+Got PCL 1.7.2 working with VTK 6.2.0.
